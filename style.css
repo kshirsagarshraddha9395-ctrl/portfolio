@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f4f4f4;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #000;
+  color: white;
+  padding: 20px;
+  position: fixed;
+  text-align: center;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid red;
+  margin-bottom: 10px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+/* Navigation */
+.sidebar nav a {
+  display: block;
+  padding: 12px;
+  margin: 10px 0;
+  background: #111;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: red;
+}
+
+/* Content */
+.content {
+  margin-left: 280px;
+  padding: 40px;
+  width: 100%;
+}
+
+section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: red;
+}
+
+/* Home */
+.home-center {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.home-center button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.resume-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  background: black;
+}
+
+
+/* Skills Cards */
+.card {
+  display: inline-block;
+  padding: 15px 25px;
+  margin: 10px;
+  background: black;
+  color: white;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: black;
+  color: white;
+  border-radius: 10px;
+}
